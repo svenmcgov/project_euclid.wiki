@@ -1,4 +1,3 @@
-## Welcome to the project_euclid wiki!
 
 ## Inspired by Ideas from Project Euler
 This is a spot to post my bright (and sometimes not-so-bright) ideas on how to solve some Project Euler-like problems.  I have no intention of spoiling the problem-solving fun for others, so I haven't explicitly given away any of the actual answers.
